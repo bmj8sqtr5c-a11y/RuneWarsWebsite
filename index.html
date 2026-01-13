@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>符文战争 - 官方档案馆</title>
+    <style>
+        /* 复古中世纪 & 魔法滤镜 */
+        body {
+            background-color: #2e2820;
+            color: #d4c29a;
+            font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 顶部大标题区块 */
+        header {
+            background-color: #1a1612;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 3px double #7a6e5a;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin: 0;
+            letter-spacing: 8px;
+            color: #e6d3a8;
+            text-shadow: 0 0 10px rgba(230, 211, 168, 0.3);
+        }
+
+        /* 导航条（SCP 顶栏风格） */
+        nav {
+            background: #3d352b;
+            text-align: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #5a4b3d;
+        }
+
+        nav a {
+            color: #d4c29a;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        nav a:hover { color: #fff; text-decoration: underline; }
+
+        /* 主体容器 */
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            background: rgba(43, 37, 31, 0.8);
+            border: 1px solid #5a4b3d;
+        }
+
+        /* 欢迎/公告区（SCP 顶部的 News 栏） */
+        .welcome-box {
+            border: 2px solid #7a6e5a;
+            padding: 20px;
+            margin-bottom: 30px;
+            background: #362f27;
+            text-align: center;
+        }
+
+        /* 核心：分支网格布局（这就是你要的系列分类） */
+        .series-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* 自动排版方块 */
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .series-card {
+            border: 1px solid #5a4b3d;
+            background: #2b251f;
+            padding: 15px;
+            transition: transform 0.2s;
+        }
+
+        .series-card:hover {
+            transform: translateY(-5px);
+            border-color: #e6d3a8;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        .series-card h3 {
+            margin-top: 0;
+            color: #ffda6a;
+            border-bottom: 1px dashed #5a4b3d;
+            padding-bottom: 10px;
+        }
+
+        .series-card p {
+            font-size: 0.85em;
+            color: #b5a483;
+        }
+
+        .series-link {
+            display: block;
+            margin: 5px 0;
+            color: #e6d3a8;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+
+        .series-link:before { content: "▶ "; font-size: 0.8em; color: #7a6e5a; }
+        .series-link:hover { text-decoration: underline; color: #fff; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8em;
+            color: #7a6e5a;
+        }
+
+        /* 魔法分割线 */
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #7a6e5a, transparent);
+            margin: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>符文战争</h1>
+    <p>—— 尘封于永恒纪元的奥术档案馆 ——</p>
+</header>
+
+<nav>
+    <a href="#">主页</a>
+    <a href="#">档案库</a>
+    <a href="#">世界观设定</a>
+    <a href="#">作者群落</a>
+    <a href="#">指导原则</a>
+</nav>
+
+<div class="container">
+    
+    <div class="welcome-box">
+        <h2>欢迎来到档案馆</h2>
+        <p>你正在访问的是受符文律法保护的绝密记录。请确保你的精神阈值足以抵御奥术残留的冲击。</p>
+        <p><strong>当前状态：</strong> 稳定 | <strong>记录总数：</strong> 1,204 卷</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="series-grid">
+        
+        <div class="series-card">
+            <h3>第一纪元：起源</h3>
+            <p>记录了世界初创时的原始符文与古神降临的传说。</p>
+            <a href="#" class="series-link">001 - 099 卷 (最初的文字)</a>
+            <a href="#" class="series-link">传说中的“始源符文”</a>
+            <a href="#" class="series-link">各大种族的诞生档案</a>
+        </div>
+
+        <div class="series-card">
+            <h3>第二纪元：纷争</h3>
+            <p>魔法文明高度发达，各大帝国因争夺奥术泉眼而爆发的惨烈战争。</p>
+            <a href="#" class="series-link">100 - 199 卷 (帝国余晖)</a>
+            <a href="#" class="series-link">著名的“断剑之役”</a>
+            <a href="#" class="series-link">被遗忘的禁忌法术</a>
+        </div>
+
+        <div class="series-card">
+            <h3>神秘遗物档案</h3>
+            <p>对危险、强大且来源不明的魔法器物进行分类与封印的记录。</p>
+            <a href="#" class="series-link">遗物分级指南</a>
+            <a href="#" class="series-link">RW-702: 永恒沙漏</a>
+            <a href="#" class="series-link">RW-815: 噬魂法杖</a>
+        </div>
+
+        <div class="series-card">
+            <h3>地理与位面</h3>
+            <p>关于符文世界各地理板块以及阴影位面的详细观测报告。</p>
+            <a href="#" class="series-link">失落大陆：亚特兰提</a>
+            <a href="#" class="series-link">星界传送门观测记录</a>
+        </div>
+
+    </div>
+
+    <div class="divider"></div>
+
+    <div style="text-align: center;">
+        <h2>最新提交作品</h2>
+        <p>（此处可以放入你最近更新的个人作品链接）</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Copyright © 2026 Shadine_cat. 符文战争档案馆</p>
+    <p>基于 SCP 基金会风格二次创作 | 遵守作者个人版权协议</p>
+</footer>
+
+</body>
+</html>
